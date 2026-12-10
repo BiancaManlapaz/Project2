@@ -4,6 +4,16 @@
   margin: 0;
 }
 
+/* Override Bootstrap primary theme */
+:root {
+      --bs-primary-base: var(--brand);
+}
+
+[data-bs-theme="dark"] {
+  --brand-soft: rgb(70, 24, 48);
+  --ink: #ffffff;
+}
+
 .site-header {
     display: flex;
     flex-direction: column;
