@@ -23,63 +23,66 @@
         </nav>
     </header>
 
-    <main>
-        <section class="hero-grid">
-            <article class="recent-works">
-                <h2>Recent Works</h2>
-                <p>Finality (2026)</p>
-                <img class="feature-image" src="photos/feature.png" alt="painting">
-                <button><a href="detail.html">View Project</a></button>
-            </article>
-            <article class="secondary-info">
-                <h2>Artist Info</h2>
-                <nav>
-                    <ul class="nav">
-                        <li><a href="#">Bio</a></li>
-                        <li><a href="#">Contact</a></li>
-                        <li><a href="#">Status</a></li>
-                    </ul>
-                </nav>
-                <h2>Quick Links</h2>
-                <nav>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="detail.html">Case Study</a></li>
-                        <li><a href="#">Contact</a></li>
-                    </ul>
-                </nav>
-            </article>
-        </section>
+	<header class="site-header">
+		<nav class="navbar md:navbar-expand" aria-label="Main navigation">
+			<div class="container-fluid">
+				<a class="navbar-brand" href="index.html">
+					<img class="logo" src="photos/logo.jpg" alt="Bianca Manlapaz logo" width="40" height="40">
+					<span>Bianca Manlapaz Creative Portfolio</span>
+				</a>
+				<dialog class="md:drawer drawer-end" id="nav-drawer">
+					<div class="drawer-header">
+						<h2 class="drawer-title h6 mb-0">Menu</h2>
+						<button type="button" class="btn-close" data-bs-toggle="drawer" data-bs-target="#nav-drawer" aria-label="Close menu"></button>
+					</div>
+					<div class="drawer-body">
+						<ul class="navbar-nav">
+							<li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+							<li class="nav-item"><a class="nav-link" href="detail.html">Case Study</a></li>
+							<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+						</ul>
+					</div>
+				</dialog>
+				<div class="navbar-actions">
+					<button type="button" class="btn-solid theme-secondary" id="dark-mode-toggle" aria-pressed="false">Dark mode: Off</button>
+					<span class="badge theme-primary saved-badge" id="saved-count" aria-live="polite">Saved: 0</span>
+				</div>
+				<button type="button" class="navbar-toggler" data-bs-toggle="drawer" data-bs-target="#nav-drawer" aria-label="Open menu">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+			</div>
+		</nav>
+	</header>
 
-        <section class="cards-gallery">
-            <article class="card">
-                <img class="image" src="photos/proj1.jpg" alt="painting">
-                <p>Is That All I Am? (2023)</p>
-                <button class="button" href="#">View Project</button>
-            </article>
-            <article class="card">
-                <img class="image" src="photos/proj2.png" alt="painting">
-                <p>Cat (2025)</p>
-                <button class="button" href="#">View Project</button>
-            </article>
-            <article class="card">
-                <img class="image" src="photos/proj3.png" alt="painting">
-                <p>Dog (2025)</p>
-                <button class="button" href="#">View Project</button>
-            </article>
-        </section>
-    </main>
+	<main>
+		<section class="hero">
+			<div class="container">
+				<h1>Recent Works</h1>
+				<p>Finality (2026)</p>
+				<img class="feature-image" src="photos/feature.png" alt="Finality, 2023">
+				<div>
+					<a class="btn-solid theme-primary" href="detail.html">View Project</a>
+				</div>
+			</div>
+		</section>
 
-    <footer class="site-footer">
-        <p>[ © 2026 Brand Identity ]</p>
-        <nav>
-            <ul class="nav">
-                <li><a href="#">[ Social Links</a></li>
-                <li><a href="https://github.com/BiancaManlapaz">/ Github /</a></li>
-                <li><a href="#">Email ]</a></li>
-            </ul>
-        </nav>
-    </footer>
+		<section class="gallery">
+			<div class="container">
+				<h2 class="mb-4">Gallery</h2>
+				<div class="row g-3" id="cards-container"></div>
+			</div>
+		</section>
+	</main>
 
+	<footer class="site-footer">
+		<p>[ © 2026 Brand Identity ]</p>
+		<nav aria-label="Footer links">
+			<ul>
+				<li><a href="#">[ Social Links</a></li>
+				<li><a href="https://github.com/BiancaManlapaz">/ Github /</a></li>
+				<li><a href="#">Email ]</a></li>
+			</ul>
+		</nav>
+	</footer>
 </body>
 </html>

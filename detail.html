@@ -26,7 +26,7 @@
 					<div class="drawer-body">
 						<ul class="navbar-nav">
 							<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-							<li class="nav-item"><a class="nav-link active" href="detail.html" aria-current="page">Case Study</a></li>
+							<li class="nav-item"><a class="nav-link active" href="detail.html">Case Study</a></li>
 							<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
 						</ul>
 					</div>
@@ -42,60 +42,91 @@
 		</nav>
 	</header>
 
-	<main class="detail-layout">
+	<main>
 		<section class="detail-hero">
-			<h1> Recent Works: Finality (2026) </h1>
-			<img class="recent-work-img" src="photos/feature.png" alt="painting">
-			<p class="lead-text">This piece explores my own gripes with myself
-				and my relationships. I often find myself struggling to connect with others
-				and feeling truly seen, this sometimes results in self-sabotage. This piece 
-				uses many washes of acrylic paint, allowing for traces of earlier colours. 
-				layers to remain visible. My work aims to relate to people with similar struggles.
-			</p>
-		</section>
-   		<section class="content-grid">
-			<article class="main-content">
-				<h2>About</h2>
-				<ul>
-					<li>Project Challenge & Solution:</li>
-						<p>Acrylic paint is difficult to work with because of
-							the short drying time. Consequently, I had to work quickly.
-						</p>
-					<li>Other Works:</li>
-						<article class="otherworks-grid">
-							<img class="image" src="photos/proj1.jpg" alt="painting">
-							<img class="image" src="photos/proj2.png" alt="painting">
-							<img class="image" src="photos/proj3.png" alt="painting">
-						</article>
-					<li>Results & Key Outcomes:</li>
-						<p>This is technically only a sketch. This is being
-							transferred onto a bigger canvas. For a sketch, it's decent.
-							Hopefully it translates well to the larger canvas.
-						</p>
-				</ul>
-			</article>
-			<article class="metadata">
-				<h2>Details</h2>
-				<p>January 2026, Acrylic on Canvas</p>
-				<p>Winsor & Newton Acrylic Paint and Winsor & Newton Acrylic Brushes</p>
-				<p>By Bianca Manlapaz</p>
-				<p>Special thanks to Angelina Rose Lyn, Kale Ratcliffe, and Mateo Dey
-					for the moral support.
+			<div class="container">
+				<h1>Recent Works: Finality (2026)</h1>
+				<img class="recent-work-img" src="images/feature.png" alt="Finality, a painting by Bianca Manlapaz">
+				<p class="lead-text">This piece explores my own gripes with myself
+					and my relationships. I often find myself struggling to connect with others
+					and feeling truly seen, this sometimes results in self-sabotage.
+					<span id="lead-more" hidden>This piece uses many washes of acrylic paint, allowing
+					traces of earlier layers to remain visible. My work aims to relate to people
+					with similar struggles.</span>
 				</p>
-			</article>
+				<button type="button" class="btn-solid theme-primary" id="read-more-toggle" aria-expanded="false" aria-controls="lead-more">Read more</button>
+			</div>
 		</section>
+
+		<div class="container detail-content">
+			<div class="row g-4">
+				<section class="col-12 md:col-8">
+					<h2>About</h2>
+					<div class="accordion">
+						<details class="accordion-item" name="about" open>
+							<summary class="accordion-header">Project Challenge &amp; Solution
+								<svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg>
+							</summary>
+							<div class="accordion-body">
+								<p>Acrylic paint is difficult to work with because of
+									the short drying time. Consequently, I had to work quickly.
+								</p>
+							</div>
+						</details>
+						<details class="accordion-item" name="about">
+							<summary class="accordion-header">Other Works
+								<svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg>
+							</summary>
+							<div class="accordion-body">
+								<div class="row g-2">
+									<div class="col-4"><img class="artwork-thumb" src="images/proj1.jpg" alt="Is That All I Am? 2023"></div>
+									<div class="col-4"><img class="artwork-thumb" src="images/proj2.png" alt="Cat, 2025"></div>
+									<div class="col-4"><img class="artwork-thumb" src="images/proj3.png" alt="Dog, 2025"></div>
+								</div>
+							</div>
+						</details>
+						<details class="accordion-item" name="about">
+							<summary class="accordion-header">Results &amp; Key Outcomes
+								<svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg>
+							</summary>
+							<div class="accordion-body">
+								<p>This is technically only a sketch. This is being
+									transferred onto a bigger canvas. For a sketch, it's decent.
+									Hopefully it translates well to the larger canvas.
+								</p>
+							</div>
+						</details>
+					</div>
+				</section>
+
+				<aside class="col-12 md:col-4">
+					<div class="meta-panel">
+						<h2>Details</h2>
+						<dl class="meta-grid">
+							<dt>Date</dt>
+							<dd>January 2026, Acrylic on Canvas</dd>
+							<dt>Materials</dt>
+							<dd>Winsor & Newton Acrylic Paint and Winsor & Newton Acrylic Brushes</dd>
+							<dt>Artist</dt>
+							<dd>Bianca Manlapaz</dd>
+							<dt>Thanks</dt>
+							<dd>Special thanks to Angelina Rose Lyn, Kale Ratcliffe, and Mateo Dey for the moral support.</dd>
+						</dl>
+					</div>
+				</aside>
+			</div>
+		</div>
 	</main>
 
-    <footer class="site-footer">
-        <p>[ © 2026 Brand Identity ]</p>
-        <nav>
-            <ul class="nav">
-                <li><a href="#">[ Social Links</a></li>
-                <li><a href="#">/ Github /</a></li>
-                <li><a href="#">Email ]</a></li>
-            </ul>
-        </nav>
-    </footer>
-
+	<footer class="site-footer">
+		<p class="mb-0">[ © 2026 Brand Identity ]</p>
+		<nav aria-label="Footer links">
+			<ul>
+				<li><a href="#">[ Social Links</a></li>
+				<li><a href="https://github.com/BiancaManlapaz">/ Github /</a></li>
+				<li><a href="#">Email ]</a></li>
+			</ul>
+		</nav>
+	</footer>
 </body>
 </html>
