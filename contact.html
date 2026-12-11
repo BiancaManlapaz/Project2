@@ -4,15 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
+
     <link rel="stylesheet" href="css/bootstrap.min.css"/>
     <link rel="stylesheet" href="css/style.css"/>
-    <!-- defer runs your scripts after the page is ready. data.js must come before main.js -->
-  	<script type="module" src="js/bootstrap.bundle.min.js"></script>
-	<script src="js/data.js" defer></script>
-  	<script src="js/main.js" defer></script>
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
 </head>
+
 <body>
-   <!-- NAVBAR -->
+    <!-- NAVBAR -->
     <header class="site-header">
         <nav class="navbar md:navbar-expand" aria-label="Main navigation">
             <div class="container-fluid d-flex align-items-center gap-3">
@@ -21,6 +23,7 @@
                          alt="Bianca Manlapaz logo" width="40" height="40">
                     <span>Bianca Manlapaz Creative Portfolio</span>
                 </a>
+
                 <dialog class="md:drawer drawer-end md:ms-auto"
                         id="nav-drawer"
                         aria-labelledby="nav-drawer-label">
@@ -34,31 +37,39 @@
                                 aria-label="Close menu">
                         </button>
                     </div>
+
                     <div class="drawer-body">
                         <ul class="navbar-nav">
                             <li class="nav-item">
+                                <a class="nav-link" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="detail.html">Case Study</a>
+                            </li>
+                            <li class="nav-item">
                                 <a class="nav-link active"
-                                   href="index.html"
-                                   aria-current="page">Home</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link"
-                                   href="detail.html">Case Study</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#">Contact</a>
+                                   href="contact.html"
+                                   aria-current="page">Contact</a>
                             </li>
                         </ul>
                     </div>
                 </dialog>
+
                 <div class="navbar-actions ms-auto md:ms-0">
-                    <button type="button" class="btn-solid theme-secondary" id="dark-mode-toggle" aria-pressed="false"> Dark mode: Off</button>
+                    <button type="button"
+                            class="btn-solid theme-secondary"
+                            id="dark-mode-toggle"
+                            aria-pressed="false">
+                        Dark mode: Off
+                    </button>
+
                     <span class="badge theme-primary saved-badge"
                           id="saved-count"
                           aria-live="polite">
                         Saved: 0
                     </span>
                 </div>
+
                 <button type="button"
                         class="navbar-toggler"
                         data-bs-toggle="drawer"
@@ -68,6 +79,7 @@
                 </button>
             </div>
         </nav>
+
         <nav aria-label="Secondary navigation">
             <ul class="nav">
                 <li><a href="index.html">Home</a></li>
@@ -76,6 +88,7 @@
             </ul>
         </nav>
     </header>
+
     <!-- MAIN CONTENT -->
     <main class="container my-5">
         <h1>Contact Me!</h1>
@@ -83,88 +96,64 @@
         <!-- CONTACT FORM -->
         <form>
             <div class="row g-4">
-
-                <!-- FIRST NAME -->
+                <!-- First name -->
                 <div class="col-12 md:col-6">
                     <div class="form-field">
                         <label for="first-name" class="form-label">First Name</label>
                         <input type="text" class="form-control" id="first-name" placeholder="Enter first name">
                     </div>
                 </div>
-
-                <!-- LAST NAME -->
+                <!-- Last name -->
                 <div class="col-12 md:col-6">
                     <div class="form-field">
                         <label for="last-name" class="form-label">Last Name</label>
                         <input type="text" class="form-control" id="last-name" placeholder="Enter last name">
                     </div>
                 </div>
-
-                <!-- EMAIL -->
-                <div class="col-12 md:col-6">
-                    <div class="form-field">
-                        <label for="email" class="form-label">Email address</label>
-                        <input type="email" class="form-control" id="email" placeholder="name@example.com">
-                    </div>
+                <!-- Topic -->
+                <div class="col-12">
+                    <label for="subject" class="form-label">Topic</label>
+                    <select class="form-control" id="subject" required>
+                        <option value="">Choose a topic</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="question">General Question</option>
+                        <option value="collaboration">Collaboration</option>
+                    </select>
                 </div>
-
-                <!-- MESSAGE -->
-                <div class="col-12 md:col-6">
+                <!-- Message -->
+                <div class="col-12">
                     <div class="form-field">
                         <label for="message" class="form-label">Message</label>
-                        <textarea class="form-control" id="message"></textarea>
+                        <textarea class="form-control" id="message" placeholder="Text..."></textarea>
                     </div>
                 </div>
-
-                <!-- FEEDBACK -->
-                <div class="col-12 md:col-6">
-                    <div class="form-field">
-                        <label for="subject" class="form-label">What is your inquiry about?</label>
-                        <select class="form-control" id="subject">
-                            <option value="">Choose an option</option>
-                            <option value="feedback">Feedback</option>
-                            <option value="question">General Question</option>
-                            <option value="collaboration">Collaboration</option>
-                        </select>
-                    </div>
-                </div>
-
-                <!-- QUESTIONS -->
-                <div class="col-12 md:col-6">
-                    <div class="form-field">
-                        <label for="questions" class="form-label">Questions</label>
-                        <input type="text" class="form-control" id="questions">
-                    </div>
-                </div>
-
-                <!-- CONSENT CHECKBOX -->
+                <!-- Consent-->
                 <div class="col-12">
                     <div class="form-field">
                         <input type="checkbox" id="checkLabel" class="check" />
                         <label for="checkLabel">I agree to be contacted regarding my inquiry.</label>
                     </div>
                 </div>
-
-                <!-- SUBMIT BUTTON -->
+                <!-- Send button-->
                 <div class="col-12">
                     <button type="submit" class="btn-solid theme-primary">
-                        Submit Message
+                        Send Message
                     </button>
                 </div>
             </div>
         </form>
     </main>
 
-	<footer class="site-footer">
-		<p>[ © 2026 Brand Identity ]</p>
-		<nav aria-label="Footer links">
-			<ul>
-				<li><a href="#">[ Social Links</a></li>
-				<li><a href="https://github.com/BiancaManlapaz">/ Github /</a></li>
-				<li><a href="#">Email ]</a></li>
-			</ul>
-		</nav>
-	</footer>
-
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>[ © 2026 Brand Identity ]</p>
+        <nav aria-label="Footer links">
+            <ul>
+                <li><a href="#">[ Social Links</a></li>
+                <li><a href="https://github.com/BiancaManlapaz">/ Github /</a></li>
+                <li><a href="#">Email ]</a></li>
+            </ul>
+        </nav>
+    </footer>
 </body>
 </html>
