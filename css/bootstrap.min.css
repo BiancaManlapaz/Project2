@@ -1,0 +1,14 @@
+/* Lightweight local layout/component layer using the Bootstrap-6-style class names specified in the assignment brief.
+   Replace this file with the official course Bootstrap 6 distribution if your instructor supplied one. */
+:root{--framework-gutter:1.25rem}
+*{box-sizing:border-box}
+.container{width:min(1120px,calc(100% - 2.5rem));margin-inline:auto}
+.row{display:flex;flex-wrap:wrap;margin-inline:calc(var(--framework-gutter)*-.5);gap:0}
+.row>[class*="col-"]{padding:calc(var(--framework-gutter)*.5);min-width:0}
+.md\:col-8{width:100%}.md\:col-4{width:100%}.md\:col-6{width:100%}.lg\:col-4{width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border:1px solid transparent;border-radius:999px;padding:.72rem 1.15rem;font:inherit;font-weight:650;text-decoration:none;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}.btn:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.btn-primary{background:var(--primary);color:white}.btn-outline{background:transparent;color:var(--text);border-color:var(--border)}
+.form-control{display:block;width:100%;padding:.8rem .9rem;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text);font:inherit}
+@media(min-width:768px){.md\:col-8{width:66.6667%}.md\:col-4{width:33.3333%}.md\:col-6{width:50%}}
+@media(min-width:1200px){.lg\:col-4{width:33.3333%}}

@@ -9,6 +9,52 @@ function updateSavedBadge() {
   }
 }
 
+// Move the carousel
+function setupCarousel() {
+  const carousel = document.getElementById("carouselExample");
+  if (!carousel) {
+    return;
+  }
+  const items = carousel.querySelectorAll(".carousel-item");
+  const dots = carousel.querySelectorAll(".carousel-indicators button");
+  function showSlide(index) {
+    const target = (index + items.length) % items.length;
+    items.forEach(function (item, itemIndex) {
+      item.classList.toggle("active", itemIndex === target);
+    });
+    dots.forEach(function (dot, dotIndex) {
+      dot.classList.toggle("active", dotIndex === target);
+      if (dotIndex === target) {
+        dot.setAttribute("aria-current", "true");
+      } else {
+        dot.removeAttribute("aria-current");
+      }
+    });
+  }
+  carousel.querySelectorAll(".carousel-control-next").forEach(function (button) {
+    button.addEventListener("click", function () {
+      const current = Array.from(items).findIndex(function (item) {
+        return item.classList.contains("active");
+      });
+      showSlide(current + 1);
+    });
+  });
+  carousel.querySelectorAll(".carousel-control-prev").forEach(function (button) {
+    button.addEventListener("click", function () {
+      const current = Array.from(items).findIndex(function (item) {
+        return item.classList.contains("active");
+      });
+
+      showSlide(current - 1);
+    });
+  });
+  dots.forEach(function (dot, index) {
+    dot.addEventListener("click", function () {
+      showSlide(index);
+    });
+  });
+}
+
 // Build the HTML for one artwork card.
 function createCardMarkup(item) {
   return `
@@ -71,11 +117,9 @@ function setupSaveButtons() {
 }
 
 // Switch dark/light mode
-function setupDarkMode() {
+  function setupDarkMode() {
   const button = document.getElementById("dark-mode-toggle");
-  if (!button) {
-    return;
-  }
+  if (!button) return;
   button.addEventListener("click", function () {
     const root = document.documentElement;
     const goingDark = root.getAttribute("data-bs-theme") !== "dark";
@@ -113,6 +157,7 @@ function setupReadMore() {
   });
 }
 
+setupCarousel();
 renderCards();
 setupSaveButtons();
 setupDarkMode();

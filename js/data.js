@@ -7,7 +7,7 @@ const artworks = [
     description: "Acrylic washes that leave traces of earlier layers visible.",
     image: "photos/feature.png",
     year: "2026",
-    alt: "Finality, a painting by Bianca Manlapaz"
+    alt: "Finality"
   },
   {
     id: 2,
@@ -16,7 +16,7 @@ const artworks = [
     description: "A painting from 2023 by Bianca Manlapaz.",
     image: "photos/proj1.jpg",
     year: "2023",
-    alt: "Is That All I Am?, a painting by Bianca Manlapaz"
+    alt: "Is That All I Am?"
   },
   {
     id: 3,
@@ -25,7 +25,7 @@ const artworks = [
     description: "A painting from 2025 by Bianca Manlapaz.",
     image: "photos/proj2.png",
     year: "2025",
-    alt: "Cat, a painting by Bianca Manlapaz"
+    alt: "Cat"
   },
   {
     id: 4,
@@ -34,7 +34,7 @@ const artworks = [
     description: "A painting from 2025 by Bianca Manlapaz.",
     image: "photos/proj3.png",
     year: "2025",
-    alt: "Dog, a painting by Bianca Manlapaz"
+    alt: "Dog"
   },
   {
     id: 5,
